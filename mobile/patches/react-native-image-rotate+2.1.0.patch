@@ -1,0 +1,27 @@
+diff --git a/node_modules/react-native-image-rotate/android/build.gradle b/node_modules/react-native-image-rotate/android/build.gradle
+index 50350dd..f1fe92f 100644
+--- a/node_modules/react-native-image-rotate/android/build.gradle
++++ b/node_modules/react-native-image-rotate/android/build.gradle
+@@ -11,12 +11,11 @@ buildscript {
+ apply plugin: 'com.android.library'
+ 
+ android {
+-    compileSdkVersion 23
+-    buildToolsVersion "23.0.1"
++    compileSdkVersion 35
+ 
+     defaultConfig {
+-        minSdkVersion 16
+-        targetSdkVersion 22
++        minSdkVersion 24
++        targetSdkVersion 35
+         versionCode 1
+         versionName "1.0"
+     }
+@@ -26,5 +25,5 @@ android {
+ }
+ 
+ dependencies {
+-    compile 'com.facebook.react:react-native:+'
++    implementation 'com.facebook.react:react-native:+'
+ }
